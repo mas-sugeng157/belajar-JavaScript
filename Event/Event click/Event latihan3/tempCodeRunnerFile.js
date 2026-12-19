@@ -1,0 +1,1 @@
+`angka ${Input} adalah Genap`

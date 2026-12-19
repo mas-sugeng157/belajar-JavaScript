@@ -1,0 +1,5 @@
+const nama = prompt("masukkan namamu")
+console.log(nama.trim())
+console.log(nama.trim().toUpperCase())
+console.log(nama.trim().length)
+console.log(nama.trim().includes("a"))
